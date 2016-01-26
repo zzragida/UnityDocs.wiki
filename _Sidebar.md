@@ -41,6 +41,7 @@
 * [[Unity Shader|https://github.com/zzragida/UnityDocs/wiki/Unity-Shader]]
   * [[Cel Shading|]]
   * [[Shader Trouble Shotting|]]
+  * [[Unity Wikibooks|]]
   * [[Unity Compute Shader|]]
   * [[Unity Legacy Shader|]]
   * [[Unity ShaderLab|]]
