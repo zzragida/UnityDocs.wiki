@@ -44,7 +44,7 @@
   * [[Other Service|]]
   * [[Push Service|]]
   * [[Social Service|]]
-* [[Unity Shader|https://github.com/zzragida/UnityDocs/wiki/Unity-Shader]]
+* [[Unity Shader|]]
   * [[Cel Shading|]]
   * [[Shader Trouble Shotting|]]
   * [[Unity Wikibooks|]]
