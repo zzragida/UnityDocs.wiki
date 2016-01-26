@@ -31,7 +31,7 @@
   * [[Script Optimization|]]
 * [[Unity Particle System|]]
 * [[Unity Physics|]]
-* [[Unity Precedural|]]
+* [[Unity Precedural|https://github.com/zzragida/UnityDocs/wiki/Unity-Procedural]]
 * [[Unity Profiler|]]
 * [[Unity Rendering|]]
   * [[Advanced Rendering Features|]]
