@@ -215,13 +215,14 @@ FallBack "VertextLit"
 * 복잡한 쉐이더 코드를 심플하게 하기 위한 프로그램
   * Simplified version of vertex/fragment program by unit way.
   * Automatically converts vertex/fragment code for various situations.
+<img src="https://github.com/zzragida/UnityDocs/blob/master/Unity%20Shader/unity_surface_shader_program.png" width=480>
 
 * 서피스 쉐이더가 단순한 이유는 엔진에서 자동으로 버텍스/프래그먼트 쉐이더 코드로 변환해주기 때문임
 * Cg나 HLSL 쉐이더 코드를 이용해서 코드를 작성하면 됨
   * Surface Shader Program => Generate by Unity Engine => Vertex/Fragment Program
 * 기본구조
-  * Surface Shader Program = Surface Code + Light Code
-
+  * **Surface Shader Program = Surface Code + Light Code**
+<img src="https://github.com/zzragida/UnityDocs/blob/master/Unity%20Shader/unity_surface_shader_program_structure.png" width=480>
  
 ## 서피스 쉐이더 작성(Writing Surface Shaders)
 ### 작업순서(Work Flow)
@@ -344,7 +345,7 @@ struct SurfaceOutputStandardSpecular
 Blue Car : Car Texture + Custom/Bodywork Shader + Blue car Material
 Red Car : Car Texture + Custom/Bodywork Shader + Red car Material
 Wheel : Car Texture + Standard Shader + Wheel Material
- 
+<img src="https://github.com/zzragida/UnityDocs/blob/master/Unity%20Shader/material_diagram.png" width=800>
 
  
 ## 스탠다드 쉐이더(Standard Shader)
@@ -372,6 +373,7 @@ The Material Editor
 * Standard: The shader exposes a “metallic” value that states whether the material is metallic or not. In the case of a metallic material, the Albedo color will control the color of your specular reflection and most light will be reflected as specular reflections. Non metallic materials will have specular reflections that are the same color as the incoming light and will barely reflect when looking at the surface face-on.
 
 * Standard (Specular setup): Choose this shader for the classic approach. A Specular color is used to control the color and strength of specular reflections in the material. This makes it possible to have a specular reflection of a different color than the diffuse reflection for instance.
+<img src="https://github.com/zzragida/UnityDocs/blob/master/Unity%20Shader/StandardShaderRubberAsMetallicOrSpecular.png" width=600>
 
  
 ## 머테리얼 파라미터(Material Parameters)
@@ -419,11 +421,11 @@ The Material Editor
 ## 머테리얼 차트(Material Charts)
 ### 메탈릭 설정을 위한 차트(Reference Chart for Metallic settings)
 * Standard 쉐이더의 Metallic
-
+<img src="https://github.com/zzragida/UnityDocs/blob/master/Unity%20Shader/StandardShaderCalibrationChartMetallic.png" width=600>
 
 ### 스펙큘러 설정을 위한 차트(Reference Chart for Specular settings)
 * Standard (Specular setup) 쉐이더의 Specular
-
+<img src="https://github.com/zzragida/UnityDocs/blob/master/Unity%20Shader/StandardShaderCalibrationChartSpecular.png" width=600>
  
  
 ## 스크립트를 통해서 머테리얼 속성정보를 접근하거나 수정하는 방법(Accessing and Modifying Material parameters vis script)
