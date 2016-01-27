@@ -95,19 +95,18 @@
  
  
 ### Using the Transport Layer API
-#### Features
-* Establishing Connections
-* Communicating using a variety of “quality of services”
-* Flow control
-* Base statistics
-* Additional services like communication via relay server or local discovery
-
-#### Workflow
-* Initialize the Network Transport Layer
-* Configure network topology
-* Create Host
-* Start communication (handling connections and sending/receiving messages)
-* Shut down library after use.
+* Features
+  * Establishing Connections
+  * Communicating using a variety of “quality of services”
+  * Flow control
+  * Base statistics
+  * Additional services like communication via relay server or local discovery
+* Workflow
+  * Initialize the Network Transport Layer
+  * Configure network topology
+  * Create Host
+  * Start communication (handling connections and sending/receiving messages)
+  * Shut down library after use.
  
  
  
