@@ -39,6 +39,7 @@
   * [[Rendering Pipeline|]]
 * [[Unity Service|]]
   * [[Ads|]]
+  * [[Analytics|]]
   * [[Build & Testing|]]
   * [[Data Service|]]
   * [[Game Service|]]
