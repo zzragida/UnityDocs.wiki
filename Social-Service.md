@@ -3,3 +3,7 @@
 * Google Plus
 * Line
 * Twitter
+* Kakao
+* PmangPlus
+* ShareSDK
+* MinguSDK
