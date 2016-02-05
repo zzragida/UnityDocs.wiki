@@ -1,0 +1,10 @@
+### Reference
+* http://docs.unity3d.com/Manual/comp-Effects.html
+* http://docs.unity3d.com/Manual/comp-ImageEffects.html
+* https://github.com/i-saint/Unity5Effects
+* https://github.com/kode80/kode80SSR
+* http://i-saint.hatenablog.com/
+* http://blogs.unity3d.com/2015/02/06/extending-unity-5-rendering-pipeline-command-buffers/
+* https://github.com/i-saint/ShadowDrawer
+* https://github.com/unity3d-jp
+* https://github.com/keijiro
